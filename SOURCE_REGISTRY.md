@@ -73,3 +73,13 @@ Eight more **REGULAR** PDF scans, found and all inspected as page images (Drive 
 - [FISIKA BESARAN & SATUAN.pdf](https://drive.google.com/file/d/1tk70EbU5QLD6lq_kKOWjvdLJaTN8S09g/view), 3pp: units, dimensions, scientific notation.
 - [FISIKA FORMATIF PARABOLA.pdf](https://drive.google.com/file/d/1bbS2-gKMBzvTJeJoC1-xQbTVzZXZTpga/view), 2pp: 20 projectile problems.
 Also previously attached **REGULAR** 5pp Formatif Parabola Lembayung X-1 and 4pp Tugas Fisika 2 Lembayung X-1, directly visually reviewed. No school document in this corpus verifies measurement or significant figures included in the actual Pre-IB SAS, so do not claim it is.
+
+## 30 November — recent source-based lesson checkpoint
+Prior in-chat source inspections and teaching (not a fresh page audit today):
+| Source | Scope | Limit / use |
+| --- | --- | --- |
+| Two KAI KOMPAS summaries (31 and 15 pages) | Algorithms and Python fundamentals, flowchart, operators, bases, conditions and loops | Official kisi-kisi not supplied in these summaries; 30 theory/20 coding practice in chat |
+| English Economics KOMPAS (46 pages) | Intro, demand, supply, equilibrium/welfare; source MCQs and four essay cases | Full translated PDF in chat only; two HTML quizzes verified present, no browser execution test |
+| Biology KOMPAS (16 pages) and Final Test Review (48 slides) | Biodiversity, classification, Monera, viruses, immunity | Prior readable content inspected; some embedded images unavailable; notes distinguish slide errors |
+| SKI KOMPAS (19 pages) | Mekah, Madinah, Khulafaur Rasyidin; 50 MCQ scope | Prior 424-point chat lesson; condensed chronology archived, historical details follow school conventions with qualifications |
+Use the new guides in README; exact original sources must be reopened for future source-specific work. Fikih/Arabic completion and History scope remain unverified.

@@ -17,6 +17,17 @@
 
 **PHYSICS MASTER CHEAT SHEET (24 NOV SAS):** [All Pre-IB kinematics formulas together + when to use each, conditions and 35-question crosswalk](guides/PHYSICS_SAS_MASTER_CHEATSHEET_2026.md). [Full 35-Q Pre-IB versus REGULAR source map](guides/PHYSICS_00_PREIB_35Q_AND_REGULAR_CROSSWALK.md).
 
+## Recent revision companions — 30 November
+
+| Subject | Guide |
+| --- | --- |
+| SKI | [Major events, chronology and memorisation](guides/SKI_SAS_CHRONOLOGY_AND_RECALL.md) |
+| Biology | [Master recall, cycles, organism associations and essays](guides/BIOLOGY_SAS_MASTER_RECALL.md) |
+| KAI | [Indonesian Python and algorithm quick reference](guides/KAI_SAS_QUICK_REFERENCE.md) |
+| Economics | [Formula and graph recall](guides/ECONOMICS_SAS_FORMULA_AND_GRAPH_RECALL.md), [50-question practice](guides/ECONOMICS_SAS_50_QUESTION_PRACTICE.html), [KOMPAS + example quiz](guides/ECONOMICS_KOMPAS_SOURCE_AND_EXAMPLES.html) |
+
+**Next scheduled subjects (30 Nov): Chemistry and History.** See the latest handoff for verified scope and remaining gaps. Original companion notes are condensed; no private source documents are mirrored.
+
 ## Quick navigation
 
 | What | Where |

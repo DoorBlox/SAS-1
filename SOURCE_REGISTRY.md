@@ -83,3 +83,13 @@ Prior in-chat source inspections and teaching (not a fresh page audit today):
 | Biology KOMPAS (16 pages) and Final Test Review (48 slides) | Biodiversity, classification, Monera, viruses, immunity | Prior readable content inspected; some embedded images unavailable; notes distinguish slide errors |
 | SKI KOMPAS (19 pages) | Mekah, Madinah, Khulafaur Rasyidin; 50 MCQ scope | Prior 424-point chat lesson; condensed chronology archived, historical details follow school conventions with qualifications |
 Use the new guides in README; exact original sources must be reopened for future source-specific work. Fikih/Arabic completion and History scope remain unverified.
+
+
+## Chemistry source update — 30 November 2026
+
+| Source | Access status | Use |
+|---|---|---|
+| Pearson Chemistry HL, third edition (2023), learner-provided Drive PDF | Contents visually inspected, selected Structure 1 chapter pages visually inspected; empty text extraction and preview capped at 150 pages; Structure 2/3 body not read | Verified headings and printed page starts; no claim of full book read |
+| Practice Package A – SAS Chemistry Grade X (learner upload, 16 pp.) | Full questions and marking scheme inspected, including carbonate diagrams | Assessment calibration, 35 MCQ + three structured; not verified actual SAS count |
+
+Original notes only are archived in [Chemistry master recall](guides/CHEMISTRY_SAS_STRUCTURE_MASTER_RECALL.md); private paper and textbook not copied.

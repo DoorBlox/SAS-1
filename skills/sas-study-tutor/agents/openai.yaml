@@ -1,0 +1,4 @@
+interface:
+  display_name: "SAS Study Tutor"
+  short_description: "Source-grounded Pre-IB lessons, memorisation, diagrams, quizzes and study handoffs"
+  default_prompt: "Teach me the attached material from start to finish, with worked examples, labelled diagrams and an exam-ready memorisation guide. Do not test me until I request practice."

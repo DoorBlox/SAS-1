@@ -34,3 +34,10 @@
 | Fikih / Arabic | Completion not established | Reopen exact source if requested |
 | Chemistry / History | Next scheduled on 30 November | History teacher scope still unknown |
 Do not auto-retest previous subjects; teach next requested topic first. Grades and sensitive learner details should remain private.
+
+
+## 30 November — Chemistry
+
+| Subject | Skills | Evidence | Status | Next action |
+|---|---|---|---|---|
+| Pre-IB Chemistry | Structure 1.1–1.3, 2.1–2.3, 3.1; green chemistry, data evaluation and experimental variables | Full original lesson and worked examples in chat; practice paper and marking scheme reviewed | **Taught; learner mastery not assessed** | Clarify or practise on explicit request |

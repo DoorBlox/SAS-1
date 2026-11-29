@@ -86,3 +86,9 @@ Both supplied Drive folders are now accessible. The first contains 20 PDFs in Ma
 4. After any materially new sources, verified progress, or a completed lesson, update the source matrix, progress and handoff in GitHub. Avoid undocumented claims of completed learning.
 
 _Last initialized: 2026-11-22 Asia/Jakarta._
+
+
+## Chemistry — latest revision companion
+
+[Chemistry SAS Structure master recall](guides/CHEMISTRY_SAS_STRUCTURE_MASTER_RECALL.md) — original notes for Structures 1.1–1.3, 2.1–2.3, 3.1 and practice-paper skills. Full lessons in chat; source inspection limits documented in the guide.
+

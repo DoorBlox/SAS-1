@@ -41,3 +41,8 @@ Do not auto-retest previous subjects; teach next requested topic first. Grades a
 | Subject | Skills | Evidence | Status | Next action |
 |---|---|---|---|---|
 | Pre-IB Chemistry | Structure 1.1–1.3, 2.1–2.3, 3.1; green chemistry, data evaluation and experimental variables | Full original lesson and worked examples in chat; practice paper and marking scheme reviewed | **Taught; learner mastery not assessed** | Clarify or practise on explicit request |
+
+
+## 30 November — History
+
+Four KOMPAS chapters summarized; **taught/reviewed in chat, mastery not assessed**. Next: clarification or practice on explicit request.

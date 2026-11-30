@@ -92,3 +92,8 @@ _Last initialized: 2026-11-22 Asia/Jakarta._
 
 [Chemistry SAS Structure master recall](guides/CHEMISTRY_SAS_STRUCTURE_MASTER_RECALL.md) — original notes for Structures 1.1–1.3, 2.1–2.3, 3.1 and practice-paper skills. Full lessons in chat; source inspection limits documented in the guide.
 
+
+
+## History revision
+
+[History SAS master recall](guides/HISTORY_SAS_MASTER_RECALL.md) — four KOMPAS chapters, key terms, inscriptions, rulers and chronology.

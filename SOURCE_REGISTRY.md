@@ -93,3 +93,8 @@ Use the new guides in README; exact original sources must be reopened for future
 | Practice Package A – SAS Chemistry Grade X (learner upload, 16 pp.) | Full questions and marking scheme inspected, including carbonate diagrams | Assessment calibration, 35 MCQ + three structured; not verified actual SAS count |
 
 Original notes only are archived in [Chemistry master recall](guides/CHEMISTRY_SAS_STRUCTURE_MASTER_RECALL.md); private paper and textbook not copied.
+
+
+## History source update — 30 November
+
+KOMPAS SAS Ganjil Sejarah X 2026 (24 pp., learner upload): source text and diagram previews available and reviewed; direct local PDF read failed. Four chapters and 35 MCQ + 5 essay practice items; not proof of actual SAS format. Only original concise notes archived: [History master recall](guides/HISTORY_SAS_MASTER_RECALL.md).

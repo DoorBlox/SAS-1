@@ -1,3 +1,7 @@
+## 1 December 2026 — Al-Qur'an Hadis quick revision (WIB)
+
+Learner requested fast teaching from KOMPAS Al-Qur'an Hadis (17 pages). Full extracted text and available page images inspected; direct local Python access failed. Source specifies five chapters, 50 MCQ in its syllabus and 15 practice MCQ with keys. Quick review covered etymological and terminological scholarly definitions, revelation stages and dalil, codification and manuscript/diacritic history, authenticity and tahaddi, miracles and source-specific word counts, seven main contents, worship categories, verse and animal associations. Word counts are explicitly module conventions, not independently verified; different-salinity water can physically mix. No assessment or mastery claim. Continue with learner-requested clarification/practice. No copyrighted source copied.
+
 ## 1 December 2026 — Geografi SAS teaching checkpoint (WIB)
 
 Learner requested a full, efficient geography lesson calibrated to KOMPAS and Pra-ASAS screenshots. KOMPAS Geografi X Ganjil 2026/2027 (27 pp.) supplied readable extracted text and diagrams, including 20 practice questions and key; screenshots (48 pp.) supplied readable visual previews of 46 distinct items from a 50-item practice interface, with #4 and #30 duplicated and #19, #26, #32, #38 absent. No official screenshot answer key supplied; not proof of actual SAS format. Direct local PDF inspection failed; teaching grounded in available text and page images.
